@@ -1,0 +1,17 @@
+<svg width="156" height="30" viewBox="0 0 156 30" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8B7CFF"/>
+    <stop offset=".5" stop-color="#6AE6D2"/>
+    <stop offset="1" stop-color="#4DF3A1"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="1" y="1" width="28" height="28" rx="10" fill="rgba(255,255,255,0.08)" stroke="url(#g1)" stroke-width="2"/>
+<path d="M10 15h10" stroke="#8B7CFF" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="15" cy="15" r="6" stroke="#5EEAD4" stroke-width="2" fill="none"/>
+<text x="38" y="21" font-family="Outfit,Segoe UI,Arial" font-weight="800" font-size="16" fill="url(#g1)" filter="url(#glow)">efff<tspan fill="white">club</tspan></text>
+</svg>
